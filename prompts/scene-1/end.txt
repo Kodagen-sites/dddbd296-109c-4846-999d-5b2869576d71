@@ -1,0 +1,19 @@
+COMPOSITION (mandatory, override defaults):
+Same room as scene-1 start. Subject still offset to RIGHT TWO-THIRDS of frame, left third still clear negative space with frame-within-frame doorway aperture. Asymmetric composition, NOT centered, rule of thirds preserved.
+
+SCENE:
+Same New York atelier as scene-1 start. Camera position unchanged. The monolithic obsidian sculpture has rotated approximately 30 degrees on its vertical axis — its hairline charcoal seams now reveal a tighter, more articulated internal grid pattern (a faint geometric lattice now visible through the crystal). The internal cool light has shifted very subtly to a slightly cooler, slightly more saturated graphite tone, suggesting "settled" or "verified" state without any explicit signage. The pale-bone floor reflection beneath the sculpture is slightly more present, suggesting that the room has darkened by a hairline degree as the sculpture's internal state strengthens. No people, no text, no signage. Same gallery, same daylight, same floor, same window position.
+
+LIGHTING: Same cool overcast museum daylight as scene-1 start. Slightly cooler key. Slight increase in floor reflection. Still gallery-museum register. Zero color casts.
+
+PALETTE: Mono-hairline. Exact same palette as scene-1 start: #F0F0EE wall, #E8E8E5 floor, #2A2A2A graphite seams + mullions, #0A0A0A deepest shadow. Strictly monochrome.
+
+CAMERA: Locked. Same wide editorial lens (28mm). Same eye-level position. Same framing. NO motion blur.
+
+NEGATIVE: No people, no text, no signage, no UI, no color accents, no warm tones, no chrome, no logos. Composition must NOT be centered. Subject in right two-thirds, left third clear.
+
+16:9 aspect ratio. Photorealistic.
+
+CONTINUITY: This is the END frame of an 8-second motion that begins with scene-1 start. The sculpture has rotated 30 degrees. The room and camera are otherwise IDENTICAL to scene-1 start.
+
+REINFORCED COMPOSITION (final reminder): subject in right two-thirds, negative space dominates left third. Asymmetric, frame-within-frame doorway aperture on left. Cinematic, not symmetric.

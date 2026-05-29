@@ -1,0 +1,17 @@
+COMPOSITION (mandatory, override defaults):
+Subject offset to RIGHT TWO-THIRDS of frame. Left third is clear negative space — soft architectural daylight on a vast, pale-bone wall plane. Asymmetric composition, NOT centered, rule of thirds. Frame-within-frame: a tall narrow doorway aperture in left foreground (shaded), with the subject sitting inside the brighter interior beyond.
+
+SCENE:
+Editorial wide shot, interior of a contemporary New York City law-and-data atelier at midday. A massive, monolithic glass-and-graphite sculpture floats in suspension at hip-height in the right two-thirds of frame: a slowly precessing slab of crystalline obsidian shot through with hairline charcoal seams, internally lit by soft cool light. Surrounding it: a hushed gallery interior — pale bone-white concrete floors with mirror reflection, hairline charcoal-grey window mullions, a single floor-to-ceiling north-facing window casting cool overcast daylight that wraps the sculpture. Faint particulate haze, no people visible, no text, no signage. Polished hairline detailing only.
+
+LIGHTING: Cool overcast museum daylight. Soft directional key from frame-left window. Subtle bounce off pale concrete floor. Zero color casts beyond off-white and graphite. Gallery-museum register.
+
+PALETTE: Mono-hairline. Off-white #F0F0EE wall, pale-bone #E8E8E5 floor, graphite #2A2A2A architectural mullions and seams in the sculpture, deep ink-black #0A0A0A in deepest shadow. NO color accents. Strictly monochrome — quiet, editorial, premium.
+
+CAMERA: Locked, wide editorial lens (28mm equivalent), eye-level, perfectly still. NO motion blur. Photorealistic, sharp focus across full depth.
+
+NEGATIVE: No people, no text, no signage, no UI elements, no colored accents, no warm tones, no neon, no chrome reflections, no logos. Composition must NOT be centered. Subject in right two-thirds, left third clear.
+
+16:9 aspect ratio.
+
+REINFORCED COMPOSITION (final reminder): subject in right two-thirds, negative space dominates left third. Asymmetric, frame-within-frame doorway aperture on left. Cinematic, not symmetric.

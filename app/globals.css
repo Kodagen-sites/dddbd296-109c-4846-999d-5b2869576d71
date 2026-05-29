@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Mono-Hairline tokens (LIGHT editorial) ---------- */
+:root {
+  --bg-primary: #F0F0EE;     /* Off-white / bone (sections + page background) */
+  --bg-secondary: #E8E8E5;   /* Pale-bone (alternating sections) */
+  --bg-tertiary: #DCDCD8;    /* Slightly deeper bone (CTA / contrast band) */
+  --bg-accent: #2A2A2A;      /* Graphite — used as inverse panel bg */
+
+  --text-primary: #0A0A0A;   /* Deep ink / near-black */
+  --text-muted: rgba(10, 10, 10, 0.62);
+  --text-faint: rgba(10, 10, 10, 0.42);
+  --text-inverse: #F0F0EE;   /* On graphite panels */
+
+  --hairline: rgba(10, 10, 10, 0.14);
+  --hairline-strong: rgba(10, 10, 10, 0.32);
+
+  --accent: #2A2A2A;         /* Graphite — used like an accent on bone */
+}
+
+html, body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+
+::selection { background: #0A0A0A; color: #F0F0EE; }
+
+/* ---------- Section rhythm (rule 1: clamp(48px, 6vw, 96px)) ---------- */
+.section-pad { padding-block: clamp(48px, 6vw, 96px); }
+
+/* ---------- Container ---------- */
+.container-x {
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+@media (min-width: 768px) {
+  .container-x { padding-left: 2.5rem; padding-right: 2.5rem; }
+}
+
+/* ---------- Display + body type scale ---------- */
+.font-display { font-family: var(--font-display), system-ui, sans-serif; font-weight: 300; letter-spacing: -0.02em; }
+.font-body { font-family: var(--font-body), system-ui, sans-serif; }
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+.eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ---------- Hairline dividers (signature for mono-hairline) ---------- */
+.hairline-top { border-top: 1px solid var(--hairline); }
+.hairline-bottom { border-bottom: 1px solid var(--hairline); }
+
+/* ---------- Reduce motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
